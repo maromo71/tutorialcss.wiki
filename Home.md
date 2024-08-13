@@ -1,7 +1,6 @@
 Welcome to the tutorialcss wiki!
 
 - [Capítulo 01: Introdução ao CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-01:-Introdu%C3%A7%C3%A3o-ao-CSS)
-
 - [Capítulo 02: Sintaxe do CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-02:-Sintaxe-do-CSS)
 [Capítulo 03: Seletores CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-03:-Seletores-CSS)
 [Capítulo 04: Inclusão de CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-04:-Inclus%C3%A3o-de-CSS)
