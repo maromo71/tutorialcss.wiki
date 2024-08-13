@@ -1,4 +1,6 @@
-🚀 CSS (Cascading Style Sheets) 🚀 é uma linguagem de estilo utilizada para descrever a apresentação visual de um documento escrito em HTML ou XML. Ele define como os elementos de uma página web devem ser exibidos, incluindo aspectos como layout, cores, fontes, espaçamento, e muito mais. O CSS é uma ferramenta essencial no desenvolvimento web moderno, permitindo que designers e desenvolvedores criem páginas esteticamente agradáveis e funcionais. Este wiki contém:
+🚀 CSS (Cascading Style Sheets) 🚀 é uma linguagem de estilo utilizada para descrever a apresentação visual de um documento escrito em HTML ou XML. Ele define como os elementos de uma página web devem ser exibidos, incluindo aspectos como layout, cores, fontes, espaçamento, e muito mais. O CSS é uma ferramenta essencial no desenvolvimento web moderno, permitindo que designers e desenvolvedores criem páginas esteticamente agradáveis e funcionais. 
+
+📔 **Conteúdo**
 
 - [Capítulo 01: Introdução ao CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-01:-Introdu%C3%A7%C3%A3o-ao-CSS)
 - [Capítulo 02: Sintaxe do CSS](https://github.com/maromo71/tutorialcss/wiki/Cap%C3%ADtulo-02:-Sintaxe-do-CSS)
